@@ -1,2 +1,2 @@
 # Attendance-Manager
-An attendance manager for colleges, can be used for taking attendance for events and classes, making things fast and easy.
+An Attendance Manager designed for colleges to simplify and speed up attendance tracking for both classes and campus events.
